@@ -30,4 +30,5 @@ Documentation for Push API is coming in few days...
 </script>
 ```
 
-Exemple application : http://matrix.pioupiou.fr
+
+Exemple application : http://matrix.openwindmap.org

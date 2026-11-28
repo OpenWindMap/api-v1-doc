@@ -1,4 +1,3 @@
 # Get support
 
-Any help request should be made on the Support Forum:
-[https://forum.openwindmap.org/](https://forum.openwindmap.org/)
+Any help request should be sent by email to contact@openwindmap.org

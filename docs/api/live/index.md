@@ -3,7 +3,7 @@
 The Live API provides access to the latest measurements from **one station** or **all stations**.
 
 ## License
-To use data from Pioupiou stations, you must comply with the license available on the [Data Licensing](../../data-licensing.md) page.
+To use data from Openwindmap stations, you must comply with the license available on the [Data Licensing](../../data-licensing.md) page.
 
 ## Endpoints
 ```bash
@@ -37,13 +37,13 @@ $ curl "https://api.openwindmap.org/v1/live/110"
 ```
 ```json
 {
-  "doc": "http://developers.pioupiou.fr/api/live/",
-  "license": "http://developers.pioupiou.fr/data-licensing",
-  "attribution": "(c) contributors of the Pioupiou wind network <http://pioupiou.fr>",
+  "doc": "http://developers.openwindmap.org/api/live/",
+  "license": "http://developers.openwindmap.org/data-licensing",
+  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": {
     "id": 110,
     "meta": {
-      "name": "Pioupiou 110"
+      "name": "Openwindmap 110"
     },
     "location": {
       "latitude": 51.368464,
@@ -76,13 +76,13 @@ $ curl "https://api.openwindmap.org/v1/live-with-meta/110"
 ```
 ```json
 {
-  "doc": "http://developers.pioupiou.fr/api/live/",
-  "license": "http://developers.pioupiou.fr/data-licensing",
-  "attribution": "(c) contributors of the Pioupiou wind network <http://pioupiou.fr>",
+  "doc": "http://developers.openwindmap.org/api/live/",
+  "license": "http://developers.openwindmap.org/data-licensing",
+  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": {
     "id": 110,
     "meta": {
-      "name": "Pioupiou 110",
+      "name": "Openwindmap 110",
       "description": null,
       "picture": null,
       "date": null,
@@ -120,14 +120,14 @@ $ curl "https://api.openwindmap.org/v1/live/all"
 ```
 ```json
 {
-  "doc": "http://developers.pioupiou.fr/api/live/",
-  "license": "http://developers.pioupiou.fr/data-licensing",
-  "attribution": "(c) contributors of the Pioupiou wind network <http://pioupiou.fr>",
+  "doc": "http://developers.openwindmap.org/api/live/",
+  "license": "http://developers.openwindmap.org/data-licensing",
+  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": [
     {
       "id": 1,
       "meta": {
-        "name": "Pioupiou 1",
+        "name": "Openwindmap 1",
       },
       "location": {
         "latitude": 0,
@@ -152,7 +152,7 @@ $ curl "https://api.openwindmap.org/v1/live/all"
     {
       "id": 27,
       "meta": {
-        "name": "Pioupiou 27",
+        "name": "Openwindmap 27",
       },
       "location": {
         "latitude": 44.907284,
@@ -188,14 +188,14 @@ $ curl "https://api.openwindmap.org/v1/live-with-meta/all"
 ```
 ```json
 {
-  "doc": "http://developers.pioupiou.fr/api/live/",
-  "license": "http://developers.pioupiou.fr/data-licensing",
-  "attribution": "(c) contributors of the Pioupiou wind network <http://pioupiou.fr>",
+  "doc": "http://developers.openwindmap.org/api/live/",
+  "license": "http://developers.openwindmap.org/data-licensing",
+  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": [
     {
       "id": 1,
       "meta": {
-        "name": "Pioupiou 1",
+        "name": "Openwindmap 1",
         "description": null,
         "picture": null,
         "date": null,
@@ -227,7 +227,7 @@ $ curl "https://api.openwindmap.org/v1/live-with-meta/all"
     {
       "id": 27,
       "meta": {
-        "name": "Pioupiou 27",
+        "name": "Openwindmap 27",
         "description": null,
         "picture": null,
         "date": null,
@@ -338,13 +338,13 @@ HTTP/1.1 200 OK
 Content-Type: text/javascript; charset=utf-8
 
 /**/ typeof myCallBackFunction === 'function' && myCallBackFunction({
-  "doc": "http://developers.pioupiou.fr/api/live/",
-  "license": "http://pioupiou.fr/license/data",
-  "attribution": "(c) contributors of the Pioupiou wind network <http://pioupiou.fr>",
+  "doc": "http://developers.openwindmap.org/api/live/",
+  "license": "http://openwindmap.org/license/data",
+  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": {
     "id": 1,
     "meta": {
-      "name": "Pioupiou 1"
+      "name": "Openwindmap 1"
     },
     "location": {
       "latitude": 0,
