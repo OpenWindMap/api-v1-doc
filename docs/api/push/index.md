@@ -31,4 +31,4 @@ Documentation for Push API is coming in few days...
 ```
 
 
-Exemple application : http://matrix.openwindmap.org
+Exemple application : https://matrix.openwindmap.org

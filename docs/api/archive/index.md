@@ -24,7 +24,7 @@ Name | Description |
 
 ### Dates format
 
-Dates and times are specified using the [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) format. The default timezone is UTC.
+Dates and times are specified using the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. The default timezone is UTC.
 
 The full representation uses the following format:
 ```
@@ -46,7 +46,7 @@ Sample | Description
 
 To avoid errors, we recommend to always use UTC dates and times.
 
-You can directly use date from [Javascript](http://www.w3schools.com/jsref/jsref_toisostring.asp)'s ```new Date().toISOString()``` or [PHP](http://php.net/manual/en/function.date.php)'s ```date("c")```.
+You can directly use date from [Javascript](https://www.w3schools.com/jsref/jsref_toisostring.asp)'s ```new Date().toISOString()``` or [PHP](https://php.net/manual/en/function.date.php)'s ```date("c")```.
 
 ## Responses
 
@@ -62,7 +62,7 @@ $ curl "https://api.openwindmap.org/v1/archive/1?start=2015-05&stop=2015-06"
 {
   "doc": "https://doc-v1.openwindmap.org/api/archive/",
   "license": "https://doc-v1.openwindmap.org/data-licensing",
-  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
+  "attribution": "(c) contributors of the Openwindmap wind network <https://openwindmap.org>",
   "legend": ["time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"],
   "units": ["utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"],
   "data": [
@@ -91,7 +91,7 @@ $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now"
 {
   "doc": "https://doc-v1.openwindmap.org/api/archive/",
   "license": "https://doc-v1.openwindmap.org/data-licensing",
-  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
+  "attribution": "(c) contributors of the Openwindmap wind network <https://openwindmap.org>",
   "legend": ["time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"],
   "units": ["utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"],
   "data": [
@@ -118,7 +118,7 @@ $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now&form
 ```
 ```no-highlight
 "License","https://doc-v1.openwindmap.org/data-licensing"
-"Attribution","(c) contributors of the Openwindmap wind network <http://openwindmap.org>"
+"Attribution","(c) contributors of the Openwindmap wind network <https://openwindmap.org>"
 "time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"
 "utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"
 "2015-08-18T12:48:23.000Z",51.368464,3.458852,1,10,17.5,247.5,null
@@ -143,7 +143,7 @@ $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now&form
 ```
 ```no-highlight
 License:        https://doc-v1.openwindmap.org/data-licensing
-Attribution:    (c) contributors of the Openwindmap wind network <http://openwindmap.org>
+Attribution:    (c) contributors of the Openwindmap wind network <https://openwindmap.org>
 time    latitude        longitude       wind_speed_min  wind_speed_avg  wind_speed_max  wind_heading    pressure
 utc     degrees degrees km/h    km/h    km/h    degrees (deprecated)
 2015-08-18T12:48:23.000Z        51.368464       3.458852        1       10      17.5    247.5   null
@@ -212,7 +212,7 @@ Content-Type: text/javascript; charset=utf-8
 /**/ typeof myCallBackFunction === 'function' && myCallBackFunction({
   "doc": "https://doc-v1.openwindmap.org/api/archive/",
   "license": "https://doc-v1.openwindmap.org/data-licensing",
-  "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
+  "attribution": "(c) contributors of the Openwindmap wind network <https://openwindmap.org>",
   "legend": ["time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"],
   "units": ["utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"],
   "data": [

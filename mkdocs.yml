@@ -26,7 +26,7 @@ markdown_extensions:
       permalink: true
   - admonition:
   
-copyright: Copyright &copy; 2015 Bac Plus Zéro SAS, &copy; 2021-2023 OpenWindMap SCIC SA - This documentation is licensed under  <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank">CC-By 4.0</a>.
+copyright: Copyright &copy; 2015 Bac Plus Zéro SAS, &copy; 2021-2023 OpenWindMap SCIC SA - This documentation is licensed under  <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC-By 4.0</a>.
 
 theme:
   name: 'material'
