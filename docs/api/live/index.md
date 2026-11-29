@@ -37,8 +37,8 @@ $ curl "https://api.openwindmap.org/v1/live/110"
 ```
 ```json
 {
-  "doc": "http://developers.openwindmap.org/api/live/",
-  "license": "http://developers.openwindmap.org/data-licensing",
+  "doc": "https://doc-v1.openwindmap.org/api/live/",
+  "license": "https://doc-v1.openwindmap.org/data-licensing",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": {
     "id": 110,
@@ -76,8 +76,8 @@ $ curl "https://api.openwindmap.org/v1/live-with-meta/110"
 ```
 ```json
 {
-  "doc": "http://developers.openwindmap.org/api/live/",
-  "license": "http://developers.openwindmap.org/data-licensing",
+  "doc": "https://doc-v1.openwindmap.org/api/live/",
+  "license": "https://doc-v1.openwindmap.org/data-licensing",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": {
     "id": 110,
@@ -120,8 +120,8 @@ $ curl "https://api.openwindmap.org/v1/live/all"
 ```
 ```json
 {
-  "doc": "http://developers.openwindmap.org/api/live/",
-  "license": "http://developers.openwindmap.org/data-licensing",
+  "doc": "https://doc-v1.openwindmap.org/api/live/",
+  "license": "https://doc-v1.openwindmap.org/data-licensing",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": [
     {
@@ -188,8 +188,8 @@ $ curl "https://api.openwindmap.org/v1/live-with-meta/all"
 ```
 ```json
 {
-  "doc": "http://developers.openwindmap.org/api/live/",
-  "license": "http://developers.openwindmap.org/data-licensing",
+  "doc": "https://doc-v1.openwindmap.org/api/live/",
+  "license": "https://doc-v1.openwindmap.org/data-licensing",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": [
     {
@@ -338,7 +338,7 @@ HTTP/1.1 200 OK
 Content-Type: text/javascript; charset=utf-8
 
 /**/ typeof myCallBackFunction === 'function' && myCallBackFunction({
-  "doc": "http://developers.openwindmap.org/api/live/",
+  "doc": "https://doc-v1.openwindmap.org/api/live/",
   "license": "http://openwindmap.org/license/data",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "data": {

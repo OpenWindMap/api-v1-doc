@@ -60,8 +60,8 @@ $ curl "https://api.openwindmap.org/v1/archive/1?start=2015-05&stop=2015-06"
 ```
 ```json
 {
-  "doc": "http://developers.openwindmap.org/api/archive/",
-  "license": "http://developers.openwindmap.org/data-licensing",
+  "doc": "https://doc-v1.openwindmap.org/api/archive/",
+  "license": "https://doc-v1.openwindmap.org/data-licensing",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "legend": ["time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"],
   "units": ["utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"],
@@ -89,8 +89,8 @@ $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now"
 ```
 ```json
 {
-  "doc": "http://developers.openwindmap.org/api/archive/",
-  "license": "http://developers.openwindmap.org/data-licensing",
+  "doc": "https://doc-v1.openwindmap.org/api/archive/",
+  "license": "https://doc-v1.openwindmap.org/data-licensing",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "legend": ["time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"],
   "units": ["utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"],
@@ -117,7 +117,7 @@ $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now"
 $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now&format=csv"
 ```
 ```no-highlight
-"License","http://developers.openwindmap.org/data-licensing"
+"License","https://doc-v1.openwindmap.org/data-licensing"
 "Attribution","(c) contributors of the Openwindmap wind network <http://openwindmap.org>"
 "time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"
 "utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"
@@ -142,7 +142,7 @@ $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now&form
 $ curl "https://api.openwindmap.org/v1/archive/110?start=last-hour&stop=now&format=txt"
 ```
 ```no-highlight
-License:        http://developers.openwindmap.org/data-licensing
+License:        https://doc-v1.openwindmap.org/data-licensing
 Attribution:    (c) contributors of the Openwindmap wind network <http://openwindmap.org>
 time    latitude        longitude       wind_speed_min  wind_speed_avg  wind_speed_max  wind_heading    pressure
 utc     degrees degrees km/h    km/h    km/h    degrees (deprecated)
@@ -210,8 +210,8 @@ HTTP/1.1 200 OK
 Content-Type: text/javascript; charset=utf-8
 
 /**/ typeof myCallBackFunction === 'function' && myCallBackFunction({
-  "doc": "http://developers.openwindmap.org/api/archive/",
-  "license": "http://developers.openwindmap.org/data-licensing",
+  "doc": "https://doc-v1.openwindmap.org/api/archive/",
+  "license": "https://doc-v1.openwindmap.org/data-licensing",
   "attribution": "(c) contributors of the Openwindmap wind network <http://openwindmap.org>",
   "legend": ["time","latitude","longitude","wind_speed_min","wind_speed_avg","wind_speed_max","wind_heading","pressure"],
   "units": ["utc","degrees","degrees","km/h","km/h","km/h","degrees","(deprecated)"],
