@@ -12,6 +12,7 @@ nav:
   - Archive: api/archive/index.md
 #  - Edit: test.md
   - Push: api/push/index.md
+  - Windbird diagnostics: doc/diag-windbird.md
 - Widgets: widgets.md
 - Licensing : data-licensing.md
 - More:
